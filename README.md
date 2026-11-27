@@ -115,7 +115,7 @@ DeepSeek 当前计价下，一天基本在几毛钱以内。
 需要 Go 1.24+、Node 18+、[Wails CLI v2](https://wails.io/docs/gettingstarted/installation)。
 
 ```bash
-git clone git@github.com:huanxiaa/study-guard.git
+git clone https://github.com/huanxiaa/study-guard.git
 cd study-guard
 wails build              # 产物在 build/bin/
 ```
@@ -157,9 +157,21 @@ tools/probe               采集探针，不依赖 API
 - **判定质量取决于目标描述**：目标越含糊，模型越容易给出无效判断
 - **没有托盘和开机自启**：目前需要手动启动，最小化到托盘、每日复盘汇总尚未实现
 
-## 参与
+## 反馈
 
-欢迎提 Issue 和 PR。如果你觉得它太吵（误报多），把界面上的「打断阈值」调高即可，0.9 会明显安静；反过来觉得太闷，降到 0.6。
+遇到问题、发现误判、想加功能，都请到 **[Issues](https://github.com/huanxiaa/study-guard/issues)** 提，这是唯一的反馈渠道。提之前建议先搜一下是否已经有人说过同样的问题。
+
+提 Issue 时如果能附上这几点，会好判断很多：
+
+- 你当时填的学习目标
+- 它给出了什么判断（截图或日志里那一段）
+- 你实际在做什么
+
+### 觉得它太吵或太闷
+
+- 误报多：把界面上的「打断阈值」调到 0.9，会安静很多
+- 该说的时候不说：降到 0.6
+- 如果调完仍不满意，把具体案例发到 Issues，这是改进提示词最有效的输入
 
 ## License
 
